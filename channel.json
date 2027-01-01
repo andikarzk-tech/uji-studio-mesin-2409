@@ -1,6 +1,127 @@
 {
-  "brand": "Parallel Earth",
-  "videos_per_day": 2,
+  "brand": "Uji studio",
+  "videos_per_day": 1,
   "youtube_channel_id": "",
-  "niche_mode": "whatif"
+  "niche_mode": "custom",
+  "visual": "cartoon",
+  "kirim": "proyek",
+  "niche": "Dongeng dan legenda Nusantara",
+  "tokoh": "Bara",
+  "sahabat": "Laras",
+  "categories": [
+    "Dongeng dan legenda Nusantara"
+  ],
+  "tags": [
+    "dongeng nusantara",
+    "legenda indonesia",
+    "cerita rakyat animasi",
+    "kisah tradisi anak",
+    "dongeng bergambar",
+    "cerita fabel lokal",
+    "uji studio",
+    "mitos nusantara"
+  ],
+  "cta_comment": "Kira-kira cerita rakyat apa lagi ya yang harus mereka masuki minggu depan?",
+  "subscribe_line": "Langganan yuk biar nggak ketinggalan petualangan seru lainnya!",
+  "character": {
+    "gaya": "mini",
+    "tokoh": "orang",
+    "motif": "polos",
+    "rambut": "topi",
+    "mata": "bulat",
+    "kepala": 44,
+    "tinggi": 42,
+    "lebar": 24,
+    "garis": 0,
+    "kotak": 0,
+    "kulit": "#e8b98d",
+    "baju": "#2b5c8f",
+    "celana": "#2b2b29",
+    "helai": "#d85a30",
+    "warna_motif": "#ffffff",
+    "bagian": [
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "caping",
+        "warna": "#e5c07b",
+        "warna2": "#854f0b"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "tas",
+        "warna": "#d85a30",
+        "warna2": "#fac775"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "tongkat",
+        "warna": "#854f0b",
+        "warna2": "#fac775"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "bentuk": [
+          {
+            "b": "kotak",
+            "di": "badan",
+            "p": [
+              0,
+              -0.08,
+              1.02
+            ],
+            "u": [
+              0.55,
+              0.45,
+              0.06
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ],
+            "w": "#f1e3c0",
+            "k": 0,
+            "g": 0,
+            "d": 0,
+            "dz": 0,
+            "t": 0.3,
+            "bulat": 0.2,
+            "l": 1
+          }
+        ]
+      }
+    ]
+  },
+  "theme": "serial",
+  "level": "anak",
+  "sumber": "dongeng",
+  "dongeng": "nusantara",
+  "duration": 60,
+  "language": "id",
+  "tts_voice": "Puck",
+  "music": "ceria"
 }
